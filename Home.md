@@ -3,4 +3,4 @@
 * [GUI](https://github.com/hern42/SpaceBanner/wiki/A-propos-de-GUI)
 * [Niveaux](https://github.com/hern42/SpaceBanner/wiki/En-relation-avec-la-carte-des-niveaux)
 * [Marines](https://github.com/hern42/SpaceBanner/wiki/En-relation-avec-les-caractéristiques-des-Marines)
-* [Mobs] (https://github.com/hern42/SpaceBanner/wiki/En-relation-avec-les-mobs)
+* [Mobs](https://github.com/hern42/SpaceBanner/wiki/En-relation-avec-les-mobs)
