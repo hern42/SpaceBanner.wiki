@@ -25,3 +25,10 @@ Compétences :
 - pouvoirs psychiques
 - interaction avec le mobilier (terminaux, portes, ascenseurs...)
 - utilisation d'artefacts (détecteurs de mouvement, etc.)
+
+
+
+
+
+***
+ADG : il semblerait que la discussion sur les points de vie et surtout le micro management des caractéristiques soit qqchose qu'il failler *réellement* faire :)
