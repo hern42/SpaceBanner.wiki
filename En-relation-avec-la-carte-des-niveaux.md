@@ -22,3 +22,4 @@
 ---
 
 ADG : comment gérer les générateurs de mob ? mobilier ? on peut penser à la grande salle aux oeufs dans *Aliens*...
+R1 [-> ADG] : mobilier ou comme une créature qui ne peut pas se déplacer. A savoir si on veut permettre au joeur de détruire le générateur. On pourrait faire une distinction mobilier / entité (pour être plus général que "créature") avec comme distinction qu'une entité peut agir (donc est prise en compte au moment de la détermination de l'initiative) alors que le mobilier non. Ca permet au générateur de ne pas être un cas spécial. Quand c'est son tour d'agir, on vérifie si les conditions de l'action sont remplies (espace disponible, etc.) et si c'est le cas, il génère un mob.
