@@ -4,4 +4,4 @@
 * [Niveaux](https://github.com/hern42/SpaceBanner/wiki/En-relation-avec-la-carte-des-niveaux)
 * [Marines](https://github.com/hern42/SpaceBanner/wiki/En-relation-avec-les-caractéristiques-des-Marines)
 * [Mobs](https://github.com/hern42/SpaceBanner/wiki/En-relation-avec-les-mobs)
-* [Perception et Environnement](https://github.com/hern42/SpaceBanner/En-relation-avec-la-perception)
+* [Perception et Environnement](https://github.com/hern42/SpaceBanner/wiki/En-relation-avec-la-perception)
