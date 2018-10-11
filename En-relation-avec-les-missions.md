@@ -3,7 +3,7 @@
 - une partie de SpaceBanner se définit par une succession de niveaux applicatifs[R1: un meilleur terme?]
 - un niveau applicatif est composé par un vaisseau (un ensemble de cartes interconnectées, du mobilier, ...(?)), une équipe contrôlée par un humain, un ensemble d'entités ennemies, des zones d'insertion (des entités de l'équipe, ou des mobs) [R1: déplacer la définition de ces zones au niveau des missions], un ensemble de missions
 - un enchaînement de missions peut contenir des séquences de missions suivant un déroulé chronologique (synchrones) et/ou des missions pouvant être réalisée sans ordre précis (asynchrones)
-- le succès d'une partie est contrôlé par un critère conditionnel portant sur le succès de tout ou partie des missions obligatoires qui la compose (ex: succès si (mission 1 et mission 2 OK) ou (mission 3 OK))
+- le succès d'une partie est contrôlé par un critère conditionnel portant sur le succès de tout ou partie des missions obligatoires qui la composent (ex: succès si (mission 1 et mission 2 OK) ou (mission 3 OK))
 - une mission peut être facultative ou obligatoire
 - si une mission obligatoire échoue, la partie est terminée (non terminée ne signifie pas obligatoirement échouée, cf. critère conditionnel)
 
