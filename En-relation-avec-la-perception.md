@@ -36,6 +36,6 @@ Par exemple :
 - L'affichage comprend ce qui est actuellement perçu (note: par affichage on entend la représentation à l'écran) et tout ou partie de ce qui est issu de la mémoire accessible par l'entité sélectionnée (les structures de type mobilier / immobilier)
 - l'affichage peut se faire via la zone de représentation principale du jeu ou via un message (ex: détecteur de mouvement, détecteurs, communication d'un membre de l'équipe, ...)
 
-### Example d'affichage
+### Question(s) d'affichage
 - un marine voit un stealer à une position P. cas 1) Le stealer se déplace et sort du champ de vision du marine. cas 2) le marine se déplace et le stealer sort du champ de vision du marine.
 [R1: pour moi, dans les deux cas le stealer n'est plus affiché]
