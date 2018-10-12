@@ -24,9 +24,9 @@ Ex: une entité W très rapide détermine un Tmax = 31, elle pourra agir aux tou
 
 ## Actions à déclenchement différé
 Il y a deux types d'actions différées :
-- les actions qui réclament un investissement en temps du **personnage**
+- les actions qui réclament un investissement en temps de l'**entité**
   - elle consomme les tours durant lesquels l'entité est active
-  - ex: E agit en 14 et 4 durant cette phase; en 14 elle souhaite hacker un terminal pour ouvrir une porte, l'action prend 3 tours "personnages". Ses tours 14 et 4 de cette phase son consommés, l'action arrivera à terme durant le premier tour durant lequel E pourra agir de la phase suivante (et consommera ce tour).
+  - ex: E agit en 14 et 4 durant cette phase; en 14 elle souhaite hacker un terminal pour ouvrir une porte, l'action prend 3 tours "entité". Ses tours 14 et 4 de cette phase son consommés, l'action arrivera à terme durant le premier tour durant lequel E pourra agir de la phase suivante (et consommera ce tour).
 - les actions qui réclament un investissement en temps de **jeu**
   - elle consomme les tours suivant leur numéro d'ordre (décroissant)
   - ex: E agit en 14 et 4 durant cette phase; en 14 elle déclenche l'explosion d'une mine à retardement qui mettra 3 tours "de jeu". La mine explosera au tour 12 (priorité minimale en cas d'ex-aequo?). Du point de vu de la mine, les tours 14, 13 et 12 ont été consommés.
