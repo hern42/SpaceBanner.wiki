@@ -4,6 +4,7 @@
 * [Niveaux](https://github.com/hern42/SpaceBanner/wiki/En-relation-avec-la-carte-des-niveaux)
 * [Marines](https://github.com/hern42/SpaceBanner/wiki/En-relation-avec-les-caractéristiques-des-Marines)
 * [Mobs](https://github.com/hern42/SpaceBanner/wiki/En-relation-avec-les-mobs)
+* [Boucle principale](https://github.com/hern42/SpaceBanner/wiki/En-relation-avec-la-boucle-principale)
 * [Perception et Environnement](https://github.com/hern42/SpaceBanner/wiki/En-relation-avec-la-perception)
 * [Eclairage](https://github.com/hern42/SpaceBanner/wiki/En-relation-avec-l-eclairage)
 * [Commandes](https://github.com/hern42/SpaceBanner/wiki/En-relation-avec-les-commandes)
