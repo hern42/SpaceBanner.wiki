@@ -1,4 +1,5 @@
 # En relation avec les caractéristiques des Marines...
+- [les entités](https://github.com/hern42/SpaceBanner/wiki/En-relation-avec-les-entités), la définition générale des entités agissantes
 
 ## Liste caractéristiques (stats) :
 * HP health points (à séparer en peu de point de vie, des points d'armure/bouclier qui se réparent si on agit dessus)
