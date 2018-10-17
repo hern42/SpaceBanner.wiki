@@ -1,7 +1,7 @@
 # Discussion sur la GUI...
 [R1: il faudrait sans doute envisager 2 présentations avec des zones de recouvrement pour les parties "PC" et "portable". Je ne sais pas s'il y a consensus mais j'envisageais un interface beaucoup plus old school pour la version PC. Dans la lignée de Crawl et autres avec l'intégralité des actions pilotables au clavier (ce qui n'empêche pas de prévoir la souris à la Brogue).]
 
-<br/>[R1: juste pour le fun, on peut jeter un oeil à des vidéos YT de présentation de "Into The Breach" (tactique, tour/tour, surface extrêmement limitée), Frozen Synamps (tactique, gestion d'une équipe, exécution des ordres en temps réel) , DoorKickers (tactique (mais pas que), des passages planification et temps réel), les squad leader / rainbow six pour la partie "ordres"]
+<br/>[R1: juste pour le fun, on peut jeter un oeil à des vidéos YT de présentation de "Into The Breach" (tactique, tour/tour, surface extrêmement limitée), Frozen Synamps (tactique, gestion d'une équipe, exécution des ordres en temps réel) , DoorKickers (tactique (mais pas que), des passages planification et temps réel), les rainbow six pour la partie "ordres"]
 
 ## Informations pertinentes en permanence pour le joueur
 [R1: est-ce qu'on envisage l'utilisation de symboles pour optimiser l'affichage d'informations (état des entités de l'équipe, en combat, ennemi détecté, ...) ? ça limiterait l'espace nécessaire. J'imagine qu'on veut limiter au maximum les basculement d'écran à des situations où elle sont absolument nécessaires (bascule vision membre de l'équipe(?) [qui consomme du temps du leader et le rend insensible à son environnement... enfin, ça c'est si les
