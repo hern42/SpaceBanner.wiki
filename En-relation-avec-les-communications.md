@@ -11,6 +11,8 @@ liens avec:
 ## Types de communication
 - informative : fonction de la perception d'une entité (ex: une entité non leader de l'équipe indique qu'elle voit un mob, un objet particulier, ...) ou de son état (blessée, ...)
 - commandes : une entité demande à une autre de réaliser une ou plusieurs actions (ex: le leader de l'équipe mais on peut imaginer ça avec d'autres mobs)
+- question : un message peut demander une prise de décision du leader d'une équipe
+<br/>[R1: on envisage ce type de message ou on est dans le cas "informatif" avec une action spécial inséré dans le système de commandes de l'entité pour la mettre en attente ? Ex: le marine découvre une nouvelle porte et demande s'il doit explorer. Imaginons qu'aucune règle préalablement définie ne puisse être appliquée, il pourrait suspendre son plan d'exécution, envoyer un message au leader pour lui demander ce qu'il doit faire par exemple (?)]
 
 ### Sous-type de communication informative
 - un message "audio" (représenté par du texte ou un ou plusieurs symboles)
