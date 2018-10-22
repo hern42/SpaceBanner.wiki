@@ -25,16 +25,8 @@ cf. problématique cellule "généraliste"/"spécialisée"
   - des déclencheurs, une liste de callback enregistré par des clients pour détecter un événement particulier (ex: si une entité se déplace sur cette case alors appelé    telle fonction de tel objet)
 
 - L'objectif est de trouver quelle est la modélisation qui offre le plus de performance, le plus d'évolutions possibles (ajout de nouvelle valeur, ...) tout en maintenant le plus de lisibilité possible. Le point le moins important étant l'espace mémoire consommé (dans la limite du raisonnable sachant qu'un niveau ne devrait pas dépasser  200x200 cellules)
-- **Question :** est-ce qu'il vaut mieux une cellule "généraliste" qui porte toutes ces informations (et qui sera donc accéder par des parties métier complètement différente (IA, représentation graphique, calcul dynamique de l'éclairage, du bruit, etc.) ou au contraire éclater ces informations dans des tableaux (ou autres) spécifiques
+- **Question :** est-ce qu'il vaut mieux une cellule "généraliste" qui porte toutes ces informations (et qui sera donc accéder par des parties métier complètement différente (IA, représentation graphique, calcul dynamique de l'éclairage, du bruit, etc.) ou au contraire éclater ces informations dans des tableaux (ou autres) spécifiques?
 
-
-## Métier/Tech/Facade
-
-### Template
-
-#### Permet de:
-
-#### Est composé de:
 
 ## Point d'entrée
 ### Spacebanner
@@ -50,20 +42,23 @@ Le point d'entrée dans le jeu
 - 1 Partie
 
 ## Outillage/Tools
+
 ### Paramètres/Parameters
+
 #### Permet de:
 - Charger les définis dans des fichiers XML(?)
 - Sauvegarder les modifications
 #### Est composé de:
 
 ### Misc (à définir)
+
 #### Permet de:
 - f( x réel [xmin ; xmax], nombre de blocs) = y (entier, [0 ; nb blocs -1])
 #### Est composé de:
 
-## Partie Métier/Modèle
+## Partie Métier
 
-### Partie/Game
+### Partie[Game]
 Une partie de SpaceBanner.
 #### Permet de:
 - débuter une partie
