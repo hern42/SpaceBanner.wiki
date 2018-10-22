@@ -1,7 +1,8 @@
 # Où on décrit les différents objets et leurs interactions
-**ATTENTION:** En chantier, partie TRES instable. Premier jet (ne tirez pas sur l'ambulance s'il y a des approches invraisemblables)
+**ATTENTION:** En chantier, partie TRES instable. Premier jet (ne tirez pas sur l'ambulance s'il y a des approches invraisemblables).
 
-## Problématiques
+
+## Problématiques
 - Un vaisseau est composé d'1 à n niveaux
 - Les niveaux d'un vaisseau sont interconnectés (au moins 2 à 2) via des cellules spéciales (cf. ci-après)
 - Un niveau représente une surface de jeu
