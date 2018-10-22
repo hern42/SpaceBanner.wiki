@@ -49,16 +49,19 @@ Le point d'entrée dans le jeu
 - Charger les définis dans des fichiers XML(?)
 - Sauvegarder les modifications
 #### Est composé de:
+-nt-
 
 ### Misc (à définir)
+-nt-
 
 #### Permet de:
 - f( x réel [xmin ; xmax], nombre de blocs) = y (entier, [0 ; nb blocs -1])
 #### Est composé de:
+-nt-
 
 ## Partie Métier
 
-### Partie[Game]
+### Partie_Game
 Une partie de SpaceBanner.
 #### Permet de:
 - débuter une partie
