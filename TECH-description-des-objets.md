@@ -64,11 +64,13 @@ Le point d'entrée dans le jeu
 #### Est composé de:
 .
 
-## Partie Métier
+## Partie Métier
+.
 
 ### Partie
-*Game*
-Une partie de SpaceBanner.
+
+*Game*.  Une partie de SpaceBanner.
+
 #### Permet de:
 - débuter une partie
 - quitter une partie
@@ -87,7 +89,9 @@ Une partie de SpaceBanner.
 - une IHM
 
 ### Manche/Round
+
 Une manche d'une partie
+
 #### Permet de:
 - détecter l'échec ou le succès de cette manche
   - de contrôler l'état des missions
