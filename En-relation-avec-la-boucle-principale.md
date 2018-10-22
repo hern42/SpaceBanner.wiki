@@ -1,8 +1,12 @@
 # Où il est question d'orchestration
 
+liens avec:
+- [Vocabulaire](https://github.com/hern42/SpaceBanner/wiki/Vocabulaire)
+
 ## Vocabulaire
+[R1: faire une page dédiée]
 - une partie de SpaceBanner se déroule en une ou plusieurs manches
-- une manche est l'enchaînement d'un ensemble de misisons dans un vaisseau donné par une équipe donnée qui se solde par un succès (et conduit à une nouvelle manche) ou un échec (et signifie la fin de la partie)
+- une manche est l'enchaînement d'un ensemble de missions dans un vaisseau donné par une équipe donnée qui se solde par un succès (et conduit à une nouvelle manche) ou un échec (et signifie la fin de la partie)
 - l'historique de jeu comprend les informations sur le déroulement des manches, de l'état de l'équipe actuelle, ...
 <br/>[R1: la partie qui suit décrit le cas "résolution non simultanée des actions"
 - une phase de jeu contient les actions qui se déroulent dans une tranche de temps donnée
