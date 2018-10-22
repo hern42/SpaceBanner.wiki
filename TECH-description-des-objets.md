@@ -42,9 +42,11 @@ Le point d'entrée dans le jeu
 - 1 Partie
 
 ## Outillage
+
 *Tools*
 
-### Paramètres
+### Paramètres
+
 *Parameters*
 
 #### Permet de:
@@ -53,7 +55,8 @@ Le point d'entrée dans le jeu
 #### Est composé de:
 .
 
-### Misc 
+### Misc
+
 (à définir)
 
 #### Permet de:
