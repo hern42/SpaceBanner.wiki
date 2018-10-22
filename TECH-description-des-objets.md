@@ -41,27 +41,30 @@ Le point d'entrée dans le jeu
 - 1 Moteur graphique
 - 1 Partie
 
-## Outillage/Tools
+## Outillage
+*Tools*
 
-### Paramètres/Parameters
+### Paramètres
+*Parameters*
 
 #### Permet de:
 - Charger les définis dans des fichiers XML(?)
 - Sauvegarder les modifications
 #### Est composé de:
--nt-
+.
 
-### Misc (à définir)
--nt-
+### Misc 
+(à définir)
 
 #### Permet de:
 - f( x réel [xmin ; xmax], nombre de blocs) = y (entier, [0 ; nb blocs -1])
 #### Est composé de:
--nt-
+.
 
 ## Partie Métier
 
-### Partie_Game
+### Partie
+*Game*
 Une partie de SpaceBanner.
 #### Permet de:
 - débuter une partie
