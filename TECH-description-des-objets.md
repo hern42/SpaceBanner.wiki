@@ -27,6 +27,7 @@ cf. problématique cellule "généraliste"/"spécialisée"
 - L'objectif est de trouver quelle est la modélisation qui offre le plus de performance, le plus d'évolutions possibles (ajout de nouvelle valeur, ...) tout en maintenant le plus de lisibilité possible. Le point le moins important étant l'espace mémoire consommé (dans la limite du raisonnable sachant qu'un niveau ne devrait pas dépasser  200x200 cellules)
 - **Question :** est-ce qu'il vaut mieux une cellule "généraliste" qui porte toutes ces informations (et qui sera donc accéder par des parties métier complètement différente (IA, représentation graphique, calcul dynamique de l'éclairage, du bruit, etc.) ou au contraire éclater ces informations dans des tableaux (ou autres) spécifiques
 
+
 ## Métier/Tech/Facade
 ### Template
 #### Permet de:
