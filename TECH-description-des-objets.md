@@ -29,6 +29,8 @@ cf. problématique cellule "généraliste"/"spécialisée"
 
 
 ## Métier/Tech/Facade
+
+
 ### Template
 #### Permet de:
 #### Est composé de:
