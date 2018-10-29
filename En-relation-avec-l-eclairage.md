@@ -4,7 +4,7 @@
 - comme un vaisseau peut être composé de plusieurs niveaux, il y peut y avoir un nombre important de sources lumineuses actives à chaque moment
 
 ## En relation avec
--  [Notebook eclairage](lighting.ipynb)
+-  [Notebook eclairage](https://nbviewer.jupyter.org/urls/github.com/hern42/SpaceBanner/wiki/lighting.ipynb)
 
 ## Différents types d'éclairage
 - point d'origine + cone de diffusion (spotlight) : lampe torche, lumières spéciales (ex: spots le long d'une coursive); ce sont des sources dynamiques (elles peuvent se déplacer)

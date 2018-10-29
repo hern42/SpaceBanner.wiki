@@ -23,4 +23,4 @@
 ### Partie Technique
 - Où on se rapproche de l'implémentation
 * [Objets et relations](https://github.com/hern42/SpaceBanner/wiki/TECH-description-des-objets)
-* [Notebook eclairage](lighting.ipynb)
+* [Notebook eclairage](https://nbviewer.jupyter.org/urls/github.com/hern42/SpaceBanner/wiki/lighting.ipynb)
