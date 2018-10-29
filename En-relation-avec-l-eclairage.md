@@ -3,6 +3,9 @@
 - les entités qui utilise la vision "humaine" ont besoin d'une source de lumière pour percevoir leur environnement
 - comme un vaisseau peut être composé de plusieurs niveaux, il y peut y avoir un nombre important de sources lumineuses actives à chaque moment
 
+## En relation avec
+-  [Notebook eclairage](lighting.ipynb)
+
 ## Différents types d'éclairage
 - point d'origine + cone de diffusion (spotlight) : lampe torche, lumières spéciales (ex: spots le long d'une coursive); ce sont des sources dynamiques (elles peuvent se déplacer)
 - surface (?) : éclairage d'une pièce par le plafond (autre cas?) ; ce sont des sources statiques
