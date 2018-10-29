@@ -18,9 +18,9 @@
 * [Combats](https://github.com/hern42/SpaceBanner/wiki/En-relation-avec-les-combats)
 
 ### Cas d'utilisation
-Où il est question de simuler des séquences de jeu
+- Où il est question de simuler des séquences de jeu
 
 ### Partie Technique
-Où on se rapproche de l'implémentation
+- Où on se rapproche de l'implémentation
 * [Objets et relations](https://github.com/hern42/SpaceBanner/wiki/TECH-description-des-objets)
 * [Notebook eclairage](lighting.ipynb)
