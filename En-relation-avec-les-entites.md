@@ -1,7 +1,7 @@
 # Où il est question de ce qui constitue une entité au sens large
 
 Cette partie est en lien avec :
-- [les marines](https://github.com/hern42/SpaceBanner/wiki/En-relation-avec-les-caractéristiques-des-Marines), une spécialisation de ce qui est décrit ici
+- [les marines](https://github.com/hern42/SpaceBanner/wiki/En-relation-avec-les-caracteristiques-des-Marines), une spécialisation de ce qui est décrit ici
 - [les combats](https://github.com/hern42/SpaceBanner/wiki/En-relation-avec-les-combats), l'application des informations décrites à la résolution d'actions
 - [les mobs](https://github.com/hern42/SpaceBanner/wiki/En-relation-avec-les-mobs), l'IA peut se servir des caractéristiques physiques 
 - [la boucle principale](https://github.com/hern42/SpaceBanner/wiki/En-relation-avec-la-boucle-principale), pour les questions de rapidité

@@ -6,7 +6,7 @@
 ### Cahier des charges et description / propositions
 * [GUI](https://github.com/hern42/SpaceBanner/wiki/A-propos-de-GUI)
 * [Niveaux](https://github.com/hern42/SpaceBanner/wiki/En-relation-avec-la-carte-des-niveaux)
-* [Marines](https://github.com/hern42/SpaceBanner/wiki/En-relation-avec-les-caractéristiques-des-Marines)
+* [Marines](https://github.com/hern42/SpaceBanner/wiki/En-relation-avec-les-caracteristiques-des-Marines)
 * [Mobs](https://github.com/hern42/SpaceBanner/wiki/En-relation-avec-les-mobs)
 * [Boucle principale](https://github.com/hern42/SpaceBanner/wiki/En-relation-avec-la-boucle-principale)
 * [Entités](https://github.com/hern42/SpaceBanner/wiki/En-relation-avec-les-entites)
