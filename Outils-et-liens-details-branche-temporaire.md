@@ -148,7 +148,7 @@ squash effd960 deuxieme commit (amend) de edits2
 
 ```
 git log --pretty=oneline
-6f4d9d5e7e86481f4dd8485a45ce8da7fa28eacb (HEAD -> master) Rebase de la mort
+6f4d9d5e7e86481f4dd8485a45ce8da7fa28eacb (HEAD -> master) Rebase des branches
 6db6d477709b303ad0f9f95f2e3288f42182f617 Commit initial
 
 cat fichier.txt

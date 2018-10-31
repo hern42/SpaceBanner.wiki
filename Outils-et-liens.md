@@ -37,7 +37,7 @@ if you want to keep the changes, git checkout -B master mytestedits
 git branch -d mytestedits to clean up
 ```
 
-- des détails sur cette techniques [ici](Outils-et-liens-details-branche-temporaire)
+- des [détails sur cette techniques](Outils-et-liens-details-branche-temporaire)
 
 ### vim-markdown
 - lien: [gabriele lana markdown](https://github.com/gabrielelana/vim-markdown)
