@@ -24,6 +24,7 @@
 - Où on se rapproche de l'implémentation
 * [Objets et relations](https://github.com/hern42/SpaceBanner/wiki/TECH-description-des-objets)
 * [Notebook eclairage](https://nbviewer.jupyter.org/urls/github.com/hern42/SpaceBanner/wiki/lighting.ipynb)
+* [Notebook eclairage - les murs](https://nbviewer.jupyter.org/urls/github.com/hern42/SpaceBanner/wiki/lighting_walls.ipynb)
 
 ### Divers
 * [Outils et références](Outils-et-liens)
