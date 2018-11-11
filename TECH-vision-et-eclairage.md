@@ -6,7 +6,6 @@ L'objectif de cette partie est de comparer différentes techniques liées à la 
 
 ## Les notebooks Python
 
-### Styles actifs (couleurs pour illumination)
 - utilisez les liens marqués "(styles)" pour garantir l'affichage des tableaux en couleur et un rendu de la visualisation. Les liens pointent sur nbviewer.jupyter.org pour l'interprétation des pages (styles appliqués aux tableaux pandas). 
 - les liens git sont là pour permettre un accès à la page de code réelle du projet et permettre des modifications.
 
