@@ -6,7 +6,7 @@ L'objectif de cette partie est de comparer différentes techniques liées à la 
 
 ## Les notebooks Python
 
-**Note:** passe par nbviewer.jupyter.org pour l'affichage [**TODO:** déplacement dans une branche du projet des fichier notebook à planifier]
+**Note:** passe par nbviewer.jupyter.org pour l'affichage (**TODO:** déplacement dans une branche du projet des fichier notebook à planifier)
 
 * [Notebook vision](https://nbviewer.jupyter.org/urls/github.com/hern42/SpaceBanner/wiki/lighting.ipynb)
 * [Notebook eclairage - les murs](https://nbviewer.jupyter.org/urls/github.com/hern42/SpaceBanner/wiki/lighting_walls.    ipynb)
