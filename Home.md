@@ -34,4 +34,4 @@ Où on se rapproche de l'implémentation.
 
 ## Ajouts principaux
 
-- (18/11/10) Développement de la partie éclairage. Atténutation.
+- (18/11/16) Développement de la partie éclairage. Premiers tests pour la détermination des facteurs de formes entre éléments d'un niveau. Objectif: radiosité !
