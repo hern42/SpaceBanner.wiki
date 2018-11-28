@@ -60,10 +60,13 @@ Ci dessous le "making of" d'un prototype pour voir où ça peut nous mener...
 * [Notebook radiosité - tests détermination facteur de forme rectangle vs rectangle (styles)](https://nbviewer.jupyter.org/urls/github.com/hern42/SpaceBanner/blob/notebooks/Notebooks/lighting_rad_formfactor_rect.ipynb)
 * [Notebook radiosité - scène de test facteurs de forme (styles)](https://nbviewer.jupyter.org/urls/github.com/hern42/SpaceBanner/blob/notebooks/Notebooks/lighting_rad_formfactor.ipynb)
 * [Notebook radiosité - scène radiosité (styles)](https://nbviewer.jupyter.org/urls/github.com/hern42/SpaceBanner/blob/notebooks/Notebooks/lighting_radiosity.ipynb)
+* [Notebook radiosité - scène de test facteurs de forme et occlusion (styles)](https://nbviewer.jupyter.org/urls/github.com/hern42/SpaceBanner/blob/notebooks/Notebooks/lighting_radiosity_occlusion.ipynb)
+
 
 #### Liens internes git SpaceBanner
 
 * [Notebook radiosité - tests détermination facteur de forme rectangle vs rectangle (git)](https/github.com/hern42/SpaceBanner/blob/notebooks/Notebooks/lighting_rad_formfactor_rect.ipynb)
 * [Notebook radiosité - scène de test facteurs de forme (git)](https:/github.com/hern42/SpaceBanner/blob/notebooks/Notebooks/lighting_rad_formfactor.ipynb)
 * [Notebook radiosité - scène radiosité (git)](https://github.com/hern42/SpaceBanner/blob/notebooks/Notebooks/lighting_radiosity.ipynb)
+* [Notebook radiosité - scène de test facteurs de forme et occlusion (git)](https://github.com/hern42/SpaceBanner/blob/notebooks/Notebooks/lighting_radiosity_occlusion.ipynb)
 
