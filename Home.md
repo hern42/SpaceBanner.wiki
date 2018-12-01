@@ -31,7 +31,8 @@ Où on se rapproche de l'implémentation.
 
 ### Divers
 * [Outils et références](Outils-et-liens)
+* [Liste de souhaits](Souhaits)
 
 ## Ajouts principaux
 
-- (18/11/21) Développement de la partie éclairage. Facteurs de forme et radiosité. Une première scène (pièce 3x3x2 sans occlusion)
+- (18/12/1) Développement de la partie éclairage. Radiosité, pièce 10x10 avec occlusion. Compartif Python / C sur performances. Feuille de route de ce POC Radiosité dans "Vision et Eclairage". Ajout d'une page "Liste de souhaits" avec tout ce qu'on voudrait trouver dans Space Banner (sans tenir compte des contraintes).

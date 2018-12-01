@@ -70,3 +70,22 @@ Ci dessous le "making of" d'un prototype pour voir où ça peut nous mener...
 * [Notebook radiosité - scène radiosité (git)](https://github.com/hern42/SpaceBanner/blob/notebooks/Notebooks/lighting_radiosity.ipynb)
 * [Notebook radiosité - scène de test facteurs de forme et occlusion (git)](https://github.com/hern42/SpaceBanner/blob/notebooks/Notebooks/lighting_radiosity_occlusion.ipynb)
 
+#### Et Maintenant ?
+
+Ce qu'on a :
+
+- une technique pour calculer les facteurs de forme de manière relativement performante quand des obstacles sont présents
+- le moyen de calculer l'exitance de chaque surface d'une scène en fonction des sources lumineuses présentes
+- le moyen de convertir cette exitance en couleur RGB via un _tone mapping operator_
+
+Pour boucler ce POC il reste les points suivants à aborder :
+
+- (majeur) savoir si cette technique peut être utilisée pour toutes les sources lumineuses de SB. En particulier celles dont :
+    - la position est dynamique (portée par une entité). **note R1:** si on fait l'approximation de remplacer la lampe portée par une entité par la cellule du plafond située au dessus de celle-ci la solution existe déjà !
+    - l'émisison de lumière ne suit pas la loi de Lambert et dont modèle de diffusion est non parfait (spot light). **note R1:** comment limiter les recalculs au maximum ; peut on facilement mettre à zéro les facteurs de formes qui ne sont pas dans la zone de diffusion de la source ; ...
+- (majeur) les portes
+- (majeur) le découpage en "zones" isolées pour le calcul des facteurs de forme (et ne pas se retrouver à devoir gérer un niveau complet qui rendrait à nouveau la solution inutilisable)
+- (mineur+) les effets volumiques (brouillard, etc.)
+- (mineur) tester la communication Python / C
+- (mineur) tester Cython
+- (majeur-) écrire les fonctions de passage 2d des niveaux vers les 3d et vice versa **note R1:** avec la prise ne compte des murs de plus d'1 bloc, des blocs isolés, etc.
