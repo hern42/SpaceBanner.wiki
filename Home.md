@@ -35,4 +35,5 @@ Où on se rapproche de l'implémentation.
 
 ## Ajouts principaux
 
+- (18/12/8) Développement de la partie éclairage. Radiosité pour sources dynamiques (spot lights)
 - (18/12/1) Développement de la partie éclairage. Radiosité, pièce 10x10 avec occlusion. Compartif Python / C sur performances. Feuille de route de ce POC Radiosité dans "Vision et Eclairage". Ajout d'une page "Liste de souhaits" avec tout ce qu'on voudrait trouver dans Space Banner (sans tenir compte des contraintes).

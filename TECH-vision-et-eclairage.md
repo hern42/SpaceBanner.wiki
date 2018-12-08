@@ -61,6 +61,7 @@ Ci dessous le "making of" d'un prototype pour voir où ça peut nous mener...
 * [Notebook radiosité - scène de test facteurs de forme (styles)](https://nbviewer.jupyter.org/urls/github.com/hern42/SpaceBanner/blob/notebooks/Notebooks/lighting_rad_formfactor.ipynb)
 * [Notebook radiosité - scène radiosité (styles)](https://nbviewer.jupyter.org/urls/github.com/hern42/SpaceBanner/blob/notebooks/Notebooks/lighting_radiosity.ipynb)
 * [Notebook radiosité - scène de test facteurs de forme et occlusion (styles)](https://nbviewer.jupyter.org/urls/github.com/hern42/SpaceBanner/blob/notebooks/Notebooks/lighting_radiosity_occlusion.ipynb)
+* [Notebook radiosité - scène, radiosité sur sources dynamiques (styles)](https://nbviewer.jupyter.org/urls/github.com/hern42/SpaceBanner/blob/notebooks/Notebooks/lighting_radiosity_dynamic1.ipynb)
 
 
 #### Liens internes git SpaceBanner
@@ -69,6 +70,7 @@ Ci dessous le "making of" d'un prototype pour voir où ça peut nous mener...
 * [Notebook radiosité - scène de test facteurs de forme (git)](https:/github.com/hern42/SpaceBanner/blob/notebooks/Notebooks/lighting_rad_formfactor.ipynb)
 * [Notebook radiosité - scène radiosité (git)](https://github.com/hern42/SpaceBanner/blob/notebooks/Notebooks/lighting_radiosity.ipynb)
 * [Notebook radiosité - scène de test facteurs de forme et occlusion (git)](https://github.com/hern42/SpaceBanner/blob/notebooks/Notebooks/lighting_radiosity_occlusion.ipynb)
+* [Notebook radiosité - scène, radiosité sur sources dynamiques (styles)](https://github.com/hern42/SpaceBanner/blob/notebooks/Notebooks/lighting_radiosity_dynamic1.ipynb)
 
 #### Et Maintenant ?
 
@@ -80,7 +82,7 @@ Ce qu'on a :
 
 Pour boucler ce POC il reste les points suivants à aborder :
 
-- (majeur) savoir si cette technique peut être utilisée pour toutes les sources lumineuses de SB. En particulier celles dont :
+- OK (majeur) savoir si cette technique peut être utilisée pour toutes les sources lumineuses de SB. En particulier celles dont :
     - la position est dynamique (portée par une entité). **note R1:** si on fait l'approximation de remplacer la lampe portée par une entité par la cellule du plafond située au dessus de celle-ci la solution existe déjà !
     - l'émisison de lumière ne suit pas la loi de Lambert et dont modèle de diffusion est non parfait (spot light). **note R1:** comment limiter les recalculs au maximum ; peut on facilement mettre à zéro les facteurs de formes qui ne sont pas dans la zone de diffusion de la source ; ...
 - (majeur) les portes
